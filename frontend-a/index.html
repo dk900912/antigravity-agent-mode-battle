@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>团团云澡屋 TuanTuan Cloud Spa｜日系治愈宠物洗护美容</title>
+  <meta name="description" content="团团云澡屋，专注温柔耐心的日系恒温泡泡浴与宠物理毛护理。分室猫狗专区、微米牛奶泡泡、一对一透明洗护，让每只小毛球都洗成软乎乎的云朵。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Noto+Sans+SC:wght@400;500;700;900&family=Nunito:wght@500;600;700;800&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Noto+Sans+SC:wght@400;500;700;900&family=Nunito:wght@500;600;700;800&display=swap" /></noscript>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">跳到主要内容</a>
+
+  <!-- Subtle Background Clay Bubbles -->
+  <div class="ambient-layer" aria-hidden="true">
+    <div class="ambient-bubble b1"></div>
+    <div class="ambient-bubble b2"></div>
+    <div class="ambient-bubble b3"></div>
+  </div>
+
+  <!-- Fixed High-Opacity Clay Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="nav-shell">
+      <a href="#top" class="brand" aria-label="团团云澡屋 返回顶部">
+        <span class="brand-mark" aria-hidden="true">
+          <!-- Custom Cloud + Paw + Bubble Mark -->
+          <svg viewBox="0 0 36 36" fill="none">
+            <path d="M10 24.5C7.2 24.5 5 22.3 5 19.6c0-2.4 1.7-4.4 4-4.8C9.8 11.4 12.9 9 16.5 9c3.1 0 5.8 1.8 7 4.4.5-.1 1-.2 1.5-.2 3.3 0 6 2.5 6 5.7 0 3.1-2.5 5.6-5.7 5.6H10z" fill="#FFFDF9"/>
+            <ellipse cx="18" cy="20.4" rx="3.4" ry="2.6" fill="#FF8C70"/>
+            <circle cx="14.2" cy="17.2" r="1.45" fill="#FF8C70"/>
+            <circle cx="16.9" cy="15.3" r="1.45" fill="#FF8C70"/>
+            <circle cx="19.8" cy="15.5" r="1.45" fill="#FF8C70"/>
+            <circle cx="22.1" cy="17.7" r="1.35" fill="#FF8C70"/>
+            <circle cx="27.5" cy="9.5" r="2.2" fill="#FFE8A3"/>
+            <circle cx="24" cy="7" r="1.2" fill="#FFFFFF"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">团团云澡屋</span>
+          <span class="brand-sub">TuanTuan Cloud Spa</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#packages" class="nav-link">服务套餐</a>
+        <a href="#gallery" class="nav-link">作品画廊</a>
+        <a href="#booking" class="nav-link">在线预约</a>
+        <a href="#reviews" class="nav-link">宠主评价</a>
+        <a href="#visit" class="nav-link">到店指南</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="nav-bookings-btn" id="openBookingsBtn" aria-label="查看我的预约记录">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="16" rx="4"/>
+            <path d="M8 3v4M16 3v4M3 10h18"/>
+            <path d="M9 15l2 2 4-4"/>
+          </svg>
+          <span>我的预约</span>
+          <span class="booking-count-badge" id="bookingCountBadge">0</span>
+        </button>
+        <a href="#booking" class="btn btn-primary btn-sm">立即预约</a>
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h12"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="移动端导航菜单" aria-hidden="true">
+    <div class="drawer-head">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <path d="M10 24.5C7.2 24.5 5 22.3 5 19.6c0-2.4 1.7-4.4 4-4.8C9.8 11.4 12.9 9 16.5 9c3.1 0 5.8 1.8 7 4.4.5-.1 1-.2 1.5-.2 3.3 0 6 2.5 6 5.7 0 3.1-2.5 5.6-5.7 5.6H10z" fill="#FFFDF9"/>
+            <ellipse cx="18" cy="20.4" rx="3.4" ry="2.6" fill="#FF8C70"/>
+            <circle cx="14.2" cy="17.2" r="1.45" fill="#FF8C70"/>
+            <circle cx="16.9" cy="15.3" r="1.45" fill="#FF8C70"/>
+            <circle cx="19.8" cy="15.5" r="1.45" fill="#FF8C70"/>
+            <circle cx="22.1" cy="17.7" r="1.35" fill="#FF8C70"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">团团云澡屋</span>
+          <span class="brand-sub">暖心宠物洗护</span>
+        </span>
+      </div>
+      <button type="button" class="icon-close-btn" id="closeDrawerBtn" aria-label="关闭导航菜单">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="drawer-nav" aria-label="移动菜单链接">
+      <a href="#packages" class="drawer-link"><span>服务套餐</span><span aria-hidden="true">→</span></a>
+      <a href="#gallery" class="drawer-link"><span>作品画廊</span><span aria-hidden="true">→</span></a>
+      <a href="#booking" class="drawer-link"><span>在线预约</span><span aria-hidden="true">→</span></a>
+      <a href="#reviews" class="drawer-link"><span>宠主评价</span><span aria-hidden="true">→</span></a>
+      <a href="#visit" class="drawer-link"><span>到店指南</span><span aria-hidden="true">→</span></a>
+    </nav>
+
+    <div class="drawer-footer">
+      <button type="button" class="btn btn-secondary btn-block" id="drawerBookingsBtn">查看我的预约</button>
+      <a href="#booking" class="btn btn-primary btn-block drawer-cta">立即预约云澡</a>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="hero-eyebrow">
+              <span class="hero-eyebrow-dot" aria-hidden="true"></span>
+              <span>日系恒温泡泡浴 · 分室猫狗透明洗护间</span>
+            </div>
+            <h1 class="hero-title">让每只小毛球，都洗成软乎乎的云朵</h1>
+            <p class="hero-desc">
+              没有匆忙的流水线和吵闹的烘干箱。团团云澡屋坚持一对一安抚洗护、低敏植萃浴露与静音手吹柔风，让胆小的猫猫和活泼的狗狗都能<span class="nowrap">舒舒服服变香香</span>。
+            </p>
+            <div class="hero-actions">
+              <a href="#booking" class="btn btn-primary btn-lg">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="16" rx="4"/>
+                  <path d="M8 3v4M16 3v4M3 10h18"/>
+                </svg>
+                <span>立即预约云澡</span>
+              </a>
+              <a href="#packages" class="btn btn-secondary btn-lg">
+                <span>查看套餐价格</span>
+              </a>
+            </div>
+            <div class="hero-trust-row">
+              <span class="trust-pill">
+                <span class="trust-pill-icon coral" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7-4.5-9.2-8.7C1 8.8 3 5 6.8 5c2.2 0 3.7 1.3 5.2 2.9C13.5 6.3 15 5 17.2 5 21 5 23 8.8 21.2 12.3 19 16.5 12 21 12 21z"/></svg>
+                </span>
+                一对一安抚洗护
+              </span>
+              <span class="trust-pill">
+                <span class="trust-pill-icon mint" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 12h10a3 3 0 1 0-3-3M4 16h13a2.5 2.5 0 1 1-2.5 2.5M4 8h6"/></svg>
+                </span>
+                40°C 恒温静音手吹
+              </span>
+              <span class="trust-pill">
+                <span class="trust-pill-icon butter" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 12.5l2 2 4-4.5"/></svg>
+                </span>
+                全程玻璃透明可视
+              </span>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-frame-backdrop" aria-hidden="true"></div>
+            <div class="hero-deco-bubble d1" aria-hidden="true"></div>
+            <div class="hero-deco-bubble d2" aria-hidden="true"></div>
+
+            <div class="hero-photo-card">
+              <div class="hero-photo-inner">
+                <img src="assets/hero-samoyed.jpg" alt="刚洗完澡毛发蓬松洁白、开心微笑的白色萨摩耶" width="960" height="1200" fetchpriority="high" />
+              </div>
+            </div>
+
+            <div class="hero-float-card top-left" aria-label="门店真实评分 4.9 分">
+              <span class="hero-float-icon butter" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17l-5.6 3 1.1-6.2L3 9.4l6.2-.9L12 2.8z"/></svg>
+              </span>
+              <div>
+                <div class="hero-float-title">4.9 / 5.0 宠主好评</div>
+                <div class="hero-float-sub">近 30 天零差评洗护</div>
+              </div>
+            </div>
+
+            <div class="hero-float-card bottom-right" aria-label="今日可预约余位">
+              <span class="hero-float-icon mint" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              </span>
+              <div>
+                <div class="hero-float-title">今日余位 4 席</div>
+                <div class="hero-float-sub">猫狗独立洗护室</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Care Pillars Strip -->
+    <section class="pillars-section" aria-label="洗护特色保障">
+      <div class="container">
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <span class="clay-icon-badge coral" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="14" r="5"/>
+                <circle cx="17" cy="8" r="3"/>
+                <circle cx="16.5" cy="17.5" r="2"/>
+              </svg>
+            </span>
+            <div>
+              <h2 class="pillar-title">低敏植萃浴露</h2>
+              <p class="pillar-desc">针对敏感肌、白毛、掉毛期定制配比，无刺鼻香精。</p>
+            </div>
+          </div>
+
+          <div class="pillar-card">
+            <span class="clay-icon-badge mint" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 12c2-3 5-3 7 0s5 3 7 0 4-3 4-3"/>
+                <path d="M3 16c2-3 5-3 7 0s5 3 7 0"/>
+                <circle cx="8" cy="7" r="2"/>
+              </svg>
+            </span>
+            <div>
+              <h2 class="pillar-title">静音手吹烘毛</h2>
+              <p class="pillar-desc">拒用封闭烘干箱，美容师全程轻柔拉毛直到根部蓬松。</p>
+            </div>
+          </div>
+
+          <div class="pillar-card">
+            <span class="clay-icon-badge butter" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 11l2-6 4 3h4l4-3 2 6a7 7 0 0 1-16 0z"/>
+                <path d="M9.5 13.5h.01M14.5 13.5h.01"/>
+                <path d="M11 16c.6.6 1.4.6 2 0"/>
+              </svg>
+            </span>
+            <div>
+              <h2 class="pillar-title">猫狗独立分区</h2>
+              <p class="pillar-desc">二楼安静猫咪专属spa间，隔音新风，减少应激紧张。</p>
+            </div>
+          </div>
+
+          <div class="pillar-card">
+            <span class="clay-icon-badge blush" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l7 3v6c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6l7-3z"/>
+                <path d="M9.2 12.2l1.9 1.9 3.8-4"/>
+              </svg>
+            </span>
+            <div>
+              <h2 class="pillar-title">一宠一具消杀</h2>
+              <p class="pillar-desc">毛巾与梳具高压蒸汽消毒，每晚紫外线循环净味。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Packages & Dynamic Price Calculator -->
+    <section class="section" id="packages">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3l2.2 4.5 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L4.8 8.2l5-.7L12 3z"/>
+            </svg>
+            透明价目 · 所见即所得
+          </span>
+          <h2 class="section-title">按毛孩子体型，挑一档舒服的云澡套餐</h2>
+          <p class="section-subtitle">切换狗狗或猫咪与对应体型，价格与预计耗时实时更新。点击任意套餐会自动带入下方预约向导，省心不用重选。</p>
+        </div>
+
+        <!-- Calculator Control Bar -->
+        <div class="calculator-bar" role="region" aria-label="套餐价格计算器">
+          <div class="calc-group">
+            <span class="calc-label">毛孩子</span>
+            <div class="segmented-well" role="group" aria-label="选择宠物类型">
+              <button type="button" class="seg-btn is-active" data-calc-type="dog" aria-pressed="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 10c-2 0-3-2-2-4s4-1 5 1h6c1-2 4-3 5-1s0 4-2 4v3a6 6 0 0 1-12 0v-3z"/>
+                  <circle cx="10" cy="12" r=".8" fill="currentColor"/>
+                  <circle cx="14" cy="12" r=".8" fill="currentColor"/>
+                  <path d="M11 14.5h2l-1 1.2-1-1.2z"/>
+                </svg>
+                <span>狗狗</span>
+              </button>
+              <button type="button" class="seg-btn" data-calc-type="cat" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 10l1.5-5 4 3h3l4-3L19 10v3a7 7 0 0 1-14 0v-3z"/>
+                  <circle cx="9.8" cy="12.5" r=".8" fill="currentColor"/>
+                  <circle cx="14.2" cy="12.5" r=".8" fill="currentColor"/>
+                  <path d="M10.8 15.2c.7.6 1.7.6 2.4 0"/>
+                </svg>
+                <span>猫咪</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="calc-group">
+            <span class="calc-label">体型</span>
+            <div class="segmented-well" role="group" aria-label="选择宠物体型" id="calcSizeGroup">
+              <button type="button" class="seg-btn size-btn is-active" data-calc-size="small" aria-pressed="true">
+                <span>小型</span>
+                <span class="seg-btn-hint" data-size-hint="small">&lt;8kg</span>
+              </button>
+              <button type="button" class="seg-btn size-btn" data-calc-size="medium" aria-pressed="false">
+                <span>中型</span>
+                <span class="seg-btn-hint" data-size-hint="medium">8–20kg</span>
+              </button>
+              <button type="button" class="seg-btn size-btn" data-calc-size="large" aria-pressed="false">
+                <span>大型</span>
+                <span class="seg-btn-hint" data-size-hint="large">&gt;20kg</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Equal-Height Clay Package Cards (rendered by app.js) -->
+        <div class="packages-grid" id="packagesGrid"></div>
+
+        <!-- Optional Add-on Chips -->
+        <div class="addons-strip">
+          <div class="addons-head">
+            <h3 class="addons-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M12 8v8M8 12h8"/>
+              </svg>
+              <span>想再精致一点？单项加购小菜单</span>
+            </h3>
+            <span class="addons-hint" id="addonsSelectedSummary">点击标签可同步加入预约账单</span>
+          </div>
+          <div class="addon-chips" id="addonsChips"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section + Before/After Slider -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="4"/>
+              <circle cx="9" cy="10" r="1.6"/>
+              <path d="M21 15l-4.5-4.5L7 19"/>
+            </svg>
+            真实洗护档案 · 零滤镜实拍
+          </span>
+          <h2 class="section-title">刚出炉的小云朵们，每一只都蓬蓬的</h2>
+          <p class="section-subtitle">左右拖动滑块看看小比熊「棉花」洗护前后的变化，也可以按品种筛选画廊，点击卡片阅读美容师手记。</p>
+        </div>
+
+        <!-- Featured Before/After Comparison Slider -->
+        <div class="compare-showcase">
+          <div class="compare-frame" id="compareFrame">
+            <img src="assets/before-bichon.jpg" alt="白色比熊修剪前毛发蓬乱的模样" class="compare-img" />
+            <div class="compare-after-wrap" id="compareAfterWrap">
+              <img src="assets/after-bichon.jpg" alt="白色比熊修剪成蓬松圆润云朵头和圆耳朵后的模样" class="compare-img" />
+            </div>
+            <span class="compare-label before">洗护前</span>
+            <span class="compare-label after">云朵修剪后</span>
+            <div class="compare-divider" id="compareDivider" aria-hidden="true"></div>
+            <button
+              type="button"
+              class="compare-handle"
+              id="compareHandle"
+              role="slider"
+              aria-label="拖动对比比熊洗护前后效果"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="50"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/>
+              </svg>
+            </button>
+          </div>
+
+          <div class="compare-info">
+            <span class="compare-tag">本周造型记录 · 对比实拍</span>
+            <h3 class="compare-title">比熊「棉花」：<br />从炸毛小狗到云朵圆圆头</h3>
+            <p class="compare-desc">
+              修剪前耳周与嘴边的卷毛略显杂乱，我们用低敏亮白氨基酸浴露做了两次深层起泡，配合 40°C 静音手吹把毛根一根根拉蓬，最后手工修出软乎乎的圆头与蓬蓬大圆耳，整只小比熊瞬间变身行走的棉花糖。
+            </p>
+            <div class="compare-meta-grid">
+              <div class="compare-meta-pill">
+                <div class="compare-meta-k">所选套餐</div>
+                <div class="compare-meta-v">招牌棉花糖SPA</div>
+              </div>
+              <div class="compare-meta-pill">
+                <div class="compare-meta-k">护理耗时</div>
+                <div class="compare-meta-v">约 110 分钟</div>
+              </div>
+              <div class="compare-meta-pill">
+                <div class="compare-meta-k">主理美容师</div>
+                <div class="compare-meta-v">林奈奈 · 资深造型师</div>
+              </div>
+              <div class="compare-meta-pill">
+                <div class="compare-meta-k">特别护理</div>
+                <div class="compare-meta-v">泪痕轻擦 + 精致圆脸</div>
+              </div>
+            </div>
+            <button type="button" class="btn btn-primary" id="bookSameBichonBtn">预约同款云朵造型</button>
+          </div>
+        </div>
+
+        <!-- Gallery Filter Pills -->
+        <div class="filter-bar" role="group" aria-label="按品种筛选作品画廊" id="galleryFilters">
+          <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">全部作品</button>
+          <button type="button" class="filter-pill" data-filter="teddy-bichon" aria-pressed="false">泰迪比熊</button>
+          <button type="button" class="filter-pill" data-filter="corgi-shiba" aria-pressed="false">柯基柴犬</button>
+          <button type="button" class="filter-pill" data-filter="golden-samoyed" aria-pressed="false">金毛萨摩</button>
+          <button type="button" class="filter-pill" data-filter="cat" aria-pressed="false">猫咪护理</button>
+        </div>
+
+        <!-- Gallery Cards Grid (rendered by app.js) -->
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- 4-Step Online Booking Wizard -->
+    <section class="section" id="booking">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="16" rx="4"/>
+              <path d="M8 3v4M16 3v4M3 10h18"/>
+              <path d="M9 15l2 2 4-4"/>
+            </svg>
+            在线预约 · 无需预付定金
+          </span>
+          <h2 class="section-title">四步约好专属时段，到店直接洗香香</h2>
+          <p class="section-subtitle">右侧实时汇总价格与预计耗时，提交后会生成带唯一编号的电子预约小票，支持复制保存与随时取消。</p>
+        </div>
+
+        <div class="booking-layout">
+          <!-- Left: Wizard Panel -->
+          <div class="wizard-card">
+            <div id="wizardFormWrap">
+              <div class="wizard-stepper" role="tablist" aria-label="预约步骤">
+                <button type="button" class="step-tab is-active" data-step-btn="1" role="tab" aria-selected="true">
+                  <span class="step-num">1</span>
+                  <span>宠物信息</span>
+                </button>
+                <button type="button" class="step-tab" data-step-btn="2" role="tab" aria-selected="false">
+                  <span class="step-num">2</span>
+                  <span>套餐加购</span>
+                </button>
+                <button type="button" class="step-tab" data-step-btn="3" role="tab" aria-selected="false">
+                  <span class="step-num">3</span>
+                  <span>日期时段</span>
+                </button>
+                <button type="button" class="step-tab" data-step-btn="4" role="tab" aria-selected="false">
+                  <span class="step-num">4</span>
+                  <span>联系确认</span>
+                </button>
+              </div>
+
+              <form id="bookingForm" novalidate>
+                <!-- Step 1: Pet Info -->
+                <div class="wizard-step-panel is-active" data-step-panel="1">
+                  <h3 class="step-heading">告诉我们，今天要来的是哪位小可爱？</h3>
+                  <p class="step-sub">选择类型与体型，我们会自动匹配对应的洗护工位和价格。</p>
+
+                  <div class="field-label" style="margin-bottom: 10px;">宠物类型 <span class="req-star">*</span></div>
+                  <div class="choice-grid-2">
+                    <button type="button" class="choice-card is-selected" data-pet-type="dog" aria-pressed="true">
+                      <span class="clay-icon-badge coral" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M6 10c-2 0-3-2-2-4s4-1 5 1h6c1-2 4-3 5-1s0 4-2 4v3a6 6 0 0 1-12 0v-3z"/>
+                          <circle cx="10" cy="12" r=".8" fill="currentColor"/>
+                          <circle cx="14" cy="12" r=".8" fill="currentColor"/>
+                        </svg>
+                      </span>
+                      <span>
+                        <span class="choice-title" style="display:block;">狗狗洗护</span>
+                        <span class="choice-sub">一楼暖阳宽敞洗护区</span>
+                      </span>
+                    </button>
+                    <button type="button" class="choice-card" data-pet-type="cat" aria-pressed="false">
+                      <span class="clay-icon-badge butter" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M5 10l1.5-5 4 3h3l4-3L19 10v3a7 7 0 0 1-14 0v-3z"/>
+                          <circle cx="9.8" cy="12.5" r=".8" fill="currentColor"/>
+                          <circle cx="14.2" cy="12.5" r=".8" fill="currentColor"/>
+                        </svg>
+                      </span>
+                      <span>
+                        <span class="choice-title" style="display:block;">猫咪洗护</span>
+                        <span class="choice-sub">二楼静音猫咪专属间</span>
+                      </span>
+                    </button>
+                  </div>
+
+                  <div class="field-label" style="margin-bottom: 10px;">宠物体型 <span class="req-star">*</span></div>
+                  <div class="choice-grid-3" id="wizardSizeGrid">
+                    <button type="button" class="choice-card vertical is-selected" data-pet-size="small" aria-pressed="true">
+                      <span class="choice-title">小型</span>
+                      <span class="choice-sub" data-wiz-size-hint="small">&lt; 8 kg</span>
+                    </button>
+                    <button type="button" class="choice-card vertical" data-pet-size="medium" aria-pressed="false">
+                      <span class="choice-title">中型</span>
+                      <span class="choice-sub" data-wiz-size-hint="medium">8 – 20 kg</span>
+                    </button>
+                    <button type="button" class="choice-card vertical" data-pet-size="large" aria-pressed="false">
+                      <span class="choice-title">大型</span>
+                      <span class="choice-sub" data-wiz-size-hint="large">&gt; 20 kg</span>
+                    </button>
+                  </div>
+
+                  <div class="field-grid">
+                    <div class="field-group">
+                      <label for="petName" class="field-label">毛孩子昵称 <span class="req-star">*</span></label>
+                      <input type="text" id="petName" class="clay-input" placeholder="例如：棉花、年糕、团子" maxlength="20" autocomplete="off" />
+                      <span class="field-error" id="errPetName" role="alert"></span>
+                    </div>
+                    <div class="field-group">
+                      <label for="petBreed" class="field-label">宠物品种 <span class="req-star">*</span></label>
+                      <input type="text" id="petBreed" class="clay-input" placeholder="例如：比熊、柯基、布偶猫" maxlength="24" autocomplete="off" />
+                      <span class="field-error" id="errPetBreed" role="alert"></span>
+                    </div>
+                  </div>
+                  <div class="quick-chips" id="breedQuickChips" aria-label="常见品种快捷填入"></div>
+                </div>
+
+                <!-- Step 2: Package & Add-ons -->
+                <div class="wizard-step-panel" data-step-panel="2">
+                  <h3 class="step-heading">挑选洗护套餐与加购项</h3>
+                  <p class="step-sub">下方价格已按当前毛孩子类型与体型实时计算。</p>
+
+                  <div class="wizard-pkg-list" id="wizardPkgList"></div>
+                  <span class="field-error" id="errPackage" role="alert"></span>
+
+                  <div class="field-label" style="margin: 18px 0 10px;">可选加购护理（可多选）</div>
+                  <div class="addon-chips" id="wizardAddonsChips"></div>
+                </div>
+
+                <!-- Step 3: Date & Time Slot -->
+                <div class="wizard-step-panel" data-step-panel="3">
+                  <h3 class="step-heading">选择到店日期与空余时段</h3>
+                  <p class="step-sub">我们坚持限流接待，确保每只小可爱都有充足安抚与手吹时间。</p>
+
+                  <div class="field-label" style="margin-bottom: 10px;">预约日期 <span class="req-star">*</span></div>
+                  <div class="date-strip" id="dateStrip" role="group" aria-label="选择未来七天预约日期"></div>
+
+                  <div class="field-label" style="margin: 18px 0 10px;">到店时段 <span class="req-star">*</span></div>
+                  <div class="slots-grid" id="slotsGrid" role="group" aria-label="选择预约时间段"></div>
+                  <span class="field-error" id="errSlot" role="alert"></span>
+                </div>
+
+                <!-- Step 4: Contact Info & Confirm -->
+                <div class="wizard-step-panel" data-step-panel="4">
+                  <h3 class="step-heading">留下联系方式，完成预约</h3>
+                  <p class="step-sub">提交后无需线上支付，我们会在到店前 1 小时发送暖心提醒。</p>
+
+                  <div class="field-grid" style="margin-bottom: 18px;">
+                    <div class="field-group">
+                      <label for="ownerName" class="field-label">家长称呼 <span class="req-star">*</span></label>
+                      <input type="text" id="ownerName" class="clay-input" placeholder="例如：林小姐 / 陈先生" maxlength="20" autocomplete="name" />
+                      <span class="field-error" id="errOwnerName" role="alert"></span>
+                    </div>
+                    <div class="field-group">
+                      <label for="ownerPhone" class="field-label">联系手机 <span class="req-star">*</span></label>
+                      <input type="tel" id="ownerPhone" class="clay-input" placeholder="11 位手机号，如 13800138000" inputmode="numeric" maxlength="11" autocomplete="tel" />
+                      <span class="field-error" id="errOwnerPhone" role="alert"></span>
+                    </div>
+                  </div>
+
+                  <div class="field-group">
+                    <label for="bookingNotes" class="field-label">性格与护理叮嘱（选填）</label>
+                    <textarea id="bookingNotes" class="clay-textarea" placeholder="比如：有点怕吹风声、耳朵比较敏感、腹部有轻微打结、希望剪短一点等等~" maxlength="200"></textarea>
+                  </div>
+                </div>
+
+                <!-- Step Navigation Buttons -->
+                <div class="wizard-nav">
+                  <button type="button" class="btn btn-secondary" id="prevStepBtn" style="visibility: hidden;">上一步</button>
+                  <button type="button" class="btn btn-primary" id="nextStepBtn">下一步</button>
+                  <button type="submit" class="btn btn-primary" id="submitBookingBtn" style="display: none;">确认生成预约凭证</button>
+                </div>
+              </form>
+            </div>
+
+            <!-- Booking Receipt Confirmation View -->
+            <div class="receipt-view" id="receiptView" aria-live="polite">
+              <div class="receipt-ticket">
+                <div class="receipt-badge-head">
+                  <div class="receipt-check-circle" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M5 12.5l4.5 4.5L19 7.5"/>
+                    </svg>
+                  </div>
+                  <h3 class="step-heading" style="margin-bottom:4px;">云澡预约已收到！期待见面</h3>
+                  <p class="step-sub" style="margin-bottom:8px;">已为你锁定专属美容师工位，凭证已保存到本地「我的预约」</p>
+                  <div class="receipt-code-pill">
+                    <span>预约号：</span>
+                    <strong id="receiptCode">TT-0000</strong>
+                  </div>
+                </div>
+
+                <div class="receipt-grid" id="receiptGrid"></div>
+
+                <div class="receipt-actions">
+                  <button type="button" class="btn btn-primary btn-sm" id="copyCodeBtn">复制预约号</button>
+                  <button type="button" class="btn btn-secondary btn-sm" id="printReceiptBtn">打印凭证</button>
+                  <button type="button" class="btn btn-mint btn-sm" id="receiptViewAllBtn">查看我的预约</button>
+                  <button type="button" class="btn btn-secondary btn-sm" id="bookAnotherBtn">再约一只毛孩子</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Live Sticky Summary Receipt -->
+          <aside class="summary-card" aria-label="实时预约账单预览">
+            <div class="summary-head">
+              <h3 class="summary-title">实时预约小票</h3>
+              <span class="summary-live-tag" id="sumLiveTag">实时算价</span>
+            </div>
+
+            <div class="summary-rows">
+              <div class="summary-row">
+                <span class="summary-k">毛孩子</span>
+                <span class="summary-v" id="sumPet">未填写昵称（狗狗 · 小型）</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-k">主选套餐</span>
+                <span class="summary-v" id="sumPackage">招牌棉花糖SPA</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-k">基础费用</span>
+                <span class="summary-v" id="sumBasePrice">¥168</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-k">预计耗时</span>
+                <span class="summary-v" id="sumDuration">约 100 分钟</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-k">预约时间</span>
+                <span class="summary-v" id="sumDateTime">请选择日期与时段</span>
+              </div>
+            </div>
+
+            <div id="sumAddonsWrap" style="display: none;">
+              <div class="summary-divider"></div>
+              <div class="summary-k" style="font-size:0.84rem; margin-bottom:8px;">已选加购项目</div>
+              <div class="summary-addons-list" id="sumAddonsList"></div>
+            </div>
+
+            <div class="summary-divider"></div>
+            <div class="summary-total-box">
+              <span class="summary-total-label">预计到店实付</span>
+              <span class="summary-total-price" id="sumTotalPrice">¥168</span>
+            </div>
+            <p class="summary-note">
+              到店检查毛发打结情况后确认最终费用，无任何隐形推销。开约前 2 小时可免费改期或取消。
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Authentic Pet Owner Reviews -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2.8l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17l-5.6 3 1.1-6.2L3 9.4l6.2-.9L12 2.8z"/>
+            </svg>
+            来自真实到店宠主的回访
+          </span>
+          <h2 class="section-title">家长们最常说：回家香了一整周</h2>
+          <p class="section-subtitle">每条评价均对应画廊里的真实毛孩子，可按标签筛选，或点开查看<span class="nowrap">洗护手记</span>。</p>
+        </div>
+
+        <!-- Rating Overview Banner -->
+        <div class="rating-overview">
+          <div class="rating-score-block">
+            <div class="rating-big">4.9</div>
+            <div class="rating-stars-row" aria-label="五星满分好评 4.9 分">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17l-5.6 3 1.1-6.2L3 9.4l6.2-.9L12 2.8z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17l-5.6 3 1.1-6.2L3 9.4l6.2-.9L12 2.8z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17l-5.6 3 1.1-6.2L3 9.4l6.2-.9L12 2.8z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17l-5.6 3 1.1-6.2L3 9.4l6.2-.9L12 2.8z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17l-5.6 3 1.1-6.2L3 9.4l6.2-.9L12 2.8z"/></svg>
+            </div>
+            <div class="rating-count-text">累计 328 条真实评价</div>
+          </div>
+
+          <div class="rating-bars" aria-label="评分分布">
+            <div class="rating-bar-row"><span>5 星</span><span class="rating-bar-track"><span class="rating-bar-fill" style="width:94%"></span></span><span>94%</span></div>
+            <div class="rating-bar-row"><span>4 星</span><span class="rating-bar-track"><span class="rating-bar-fill" style="width:5%"></span></span><span>5%</span></div>
+            <div class="rating-bar-row"><span>3 星</span><span class="rating-bar-track"><span class="rating-bar-fill" style="width:1%"></span></span><span>1%</span></div>
+          </div>
+
+          <div class="rating-badges-col">
+            <span class="review-stat-pill">复购率 92%</span>
+            <span class="review-stat-pill">猫咪家长好评 98%</span>
+            <span class="review-stat-pill">透明可视 100%</span>
+          </div>
+        </div>
+
+        <!-- Review Tag Filters -->
+        <div class="filter-bar" role="group" aria-label="按评价标签筛选" id="reviewFilters">
+          <button type="button" class="filter-pill is-active" data-review-filter="all" aria-pressed="true">全部评价</button>
+          <button type="button" class="filter-pill" data-review-filter="温柔耐心" aria-pressed="false">温柔耐心</button>
+          <button type="button" class="filter-pill" data-review-filter="造型惊艳" aria-pressed="false">造型惊艳</button>
+          <button type="button" class="filter-pill" data-review-filter="环境香香" aria-pressed="false">环境香香</button>
+          <button type="button" class="filter-pill" data-review-filter="猫猫友好" aria-pressed="false">猫猫友好</button>
+        </div>
+
+        <!-- 6 Authentic Reviews Grid (rendered by app.js) -->
+        <div class="reviews-grid" id="reviewsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Visit Info Section -->
+    <section class="section" id="visit" style="padding-top: 26px;">
+      <div class="container">
+        <div class="visit-card">
+          <div>
+            <span class="section-eyebrow" style="margin-bottom:14px;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/>
+                <circle cx="12" cy="11" r="2.2"/>
+              </svg>
+              门店指南
+            </span>
+            <h2 class="visit-title">欢迎带毛孩子来云澡屋坐坐</h2>
+            <p class="visit-desc">门口有软垫等候区与宠物安全门栏，即使第一次来店里也不用紧张。建议提前 1 天在线预约，周末时段通常提前约满。</p>
+            <a href="#booking" class="btn btn-primary">预约今日 / 周末时段</a>
+          </div>
+
+          <div class="visit-info-grid">
+            <div class="visit-info-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/>
+                <circle cx="12" cy="11" r="2.2"/>
+              </svg>
+              <div>
+                <div class="visit-k">门店地址</div>
+                <div class="visit-v">静安区桃屿路 88 弄 <span class="nowrap">12 号</span></div>
+              </div>
+            </div>
+            <div class="visit-info-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M12 7v5l3 2"/>
+              </svg>
+              <div>
+                <div class="visit-k">营业时间</div>
+                <div class="visit-v">周二至周日 10:00–20:00</div>
+              </div>
+            </div>
+            <div class="visit-info-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3.1 5.2 2 2 0 0 1 5.1 3h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L9.1 11a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7A2 2 0 0 1 22 16.9z"/>
+              </svg>
+              <div>
+                <div class="visit-k">温柔专线</div>
+                <div class="visit-v">400-820-6188</div>
+              </div>
+            </div>
+            <div class="visit-info-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="16" rx="4"/>
+                <path d="M7 12h10M12 8v8"/>
+              </svg>
+              <div>
+                <div class="visit-k">停车与接送</div>
+                <div class="visit-v">门前 2h 免费停车位</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="#top" class="brand" aria-label="团团云澡屋">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none">
+              <path d="M10 24.5C7.2 24.5 5 22.3 5 19.6c0-2.4 1.7-4.4 4-4.8C9.8 11.4 12.9 9 16.5 9c3.1 0 5.8 1.8 7 4.4.5-.1 1-.2 1.5-.2 3.3 0 6 2.5 6 5.7 0 3.1-2.5 5.6-5.7 5.6H10z" fill="#FFFDF9"/>
+              <ellipse cx="18" cy="20.4" rx="3.4" ry="2.6" fill="#FF8C70"/>
+              <circle cx="14.2" cy="17.2" r="1.45" fill="#FF8C70"/>
+              <circle cx="16.9" cy="15.3" r="1.45" fill="#FF8C70"/>
+              <circle cx="19.8" cy="15.5" r="1.45" fill="#FF8C70"/>
+              <circle cx="22.1" cy="17.7" r="1.35" fill="#FF8C70"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">团团云澡屋</span>
+            <span class="brand-sub">让每次洗澡都像抱云朵</span>
+          </span>
+        </a>
+
+        <div class="footer-links">
+          <a href="#packages">服务套餐</a>
+          <a href="#gallery">作品画廊</a>
+          <a href="#booking">在线预约</a>
+          <a href="#reviews">宠主评价</a>
+          <a href="#visit">到店指南</a>
+        </div>
+
+        <div class="footer-copy">© 2026 团团云澡屋 TuanTuan Cloud Spa</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Gallery Lightbox Modal -->
+  <div class="modal-overlay" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 class="modal-title" id="lightboxTitle">作品详情</h3>
+        <button type="button" class="icon-close-btn" id="closeLightboxBtn" aria-label="关闭作品详情">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <path d="M6 6l12 12M18 6L6 18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="lightbox-grid" id="lightboxContent"></div>
+    </div>
+  </div>
+
+  <!-- My Bookings Modal -->
+  <div class="modal-overlay" id="bookingsModal" role="dialog" aria-modal="true" aria-labelledby="bookingsModalTitle" aria-hidden="true">
+    <div class="modal-dialog compact">
+      <div class="modal-header">
+        <h3 class="modal-title" id="bookingsModalTitle">我的预约记录</h3>
+        <button type="button" class="icon-close-btn" id="closeBookingsBtn" aria-label="关闭我的预约">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <path d="M6 6l12 12M18 6L6 18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="bookings-list" id="bookingsList"></div>
+    </div>
+  </div>
+
+  <!-- Subtle Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
